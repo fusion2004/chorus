@@ -42,6 +42,11 @@
       "description": "Use a shorter cooldown for container images and GitHub Actions",
       "matchManagers": ["docker-compose", "dockerfile", "github-actions"],
       "minimumReleaseAge": "1 day"
+    },
+    {
+      "description": "Adopt our own packages' releases right away instead of waiting out minimumReleaseAge (Yarn's npmPreapprovedPackages does the same)",
+      "matchPackageNames": ["@fusion2004/**"],
+      "minimumReleaseAge": null
     }
   ]
 }
