@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll } from 'vitest';
-import { container } from '@sapphire/pieces';
+import { container } from '@sapphire/framework';
 import { isCompoAdmin, CompoAdminOnly } from '@src/preconditions/CompoAdminOnly.js';
 import { roleIds } from '@src/utils/roles.js';
 import {

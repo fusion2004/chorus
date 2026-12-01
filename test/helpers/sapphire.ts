@@ -1,5 +1,5 @@
-import { container } from '@sapphire/pieces';
 import {
+  container,
   ArgumentStore,
   CommandStore,
   InteractionHandlerStore,
