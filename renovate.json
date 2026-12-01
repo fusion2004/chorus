@@ -6,27 +6,6 @@
   "rangeStrategy": "bump",
   "packageRules": [
     {
-      "description": "Stay on the current Node.js LTS line in mise.toml; bump major versions deliberately",
-      "matchManagers": ["mise"],
-      "matchDepNames": ["node"],
-      "matchUpdateTypes": ["major"],
-      "enabled": false
-    },
-    {
-      "description": "Bump engines.node deliberately: Railpack builds production with the Node.js version it names",
-      "matchManagers": ["npm"],
-      "matchDepTypes": ["engines"],
-      "matchDepNames": ["node"],
-      "enabled": false
-    },
-    {
-      "description": "Keep @types/node aligned with the Node.js major version we run",
-      "matchManagers": ["npm"],
-      "matchPackageNames": ["@types/node"],
-      "matchUpdateTypes": ["major"],
-      "enabled": false
-    },
-    {
       "description": "Keep major Yarn upgrades in sync across mise.toml and package.json packageManager",
       "matchManagers": ["mise", "npm"],
       "matchDepNames": ["yarn"],
