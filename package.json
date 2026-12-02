@@ -7,7 +7,7 @@
   "main": "dist/index.js",
   "type": "module",
   "dependencies": {
-    "@aws-sdk/client-polly": "^3.1177.0",
+    "@aws-sdk/client-polly": "^3.1179.0",
     "@eyevinn/srt": "^0.8.3",
     "@fusion2004/nodeshout-koffi": "^3.2.1",
     "@mux/ts": "^16.3.0",
@@ -26,7 +26,7 @@
     "zlib-sync": "^0.1.10"
   },
   "engines": {
-    "node": "26.x"
+    "node": "26.13.1"
   },
   "scripts": {
     "dev": "tsx watch src/index.ts | pino-pretty",
@@ -44,16 +44,16 @@
   },
   "devDependencies": {
     "@types/lodash-es": "^4.17.12",
-    "@types/node": "^26.6.7",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "pino-pretty": "^13.2.0",
-    "railway": "^3.17.0",
+    "railway": "^3.19.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "resolutions": {
     "@eyevinn/srt/node-gyp": "^13.1.0"
