@@ -5,9 +5,9 @@ __metadata:
   version: 10
   cacheKey: 10
 
-"@aws-sdk/client-polly@npm:^3.1177.0":
-  version: 3.1178.0
-  resolution: "@aws-sdk/client-polly@npm:3.1178.0"
+"@aws-sdk/client-polly@npm:^3.1179.0":
+  version: 3.1179.0
+  resolution: "@aws-sdk/client-polly@npm:3.1179.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-node": "npm:^3.972.99"
@@ -19,7 +19,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/82462b891050013eb413dd69d244b3304ef63c2a99b9bf32b13c44a0baa7511b408308fc7c9ec357dd36ef7c40cb361c58ad2cba78684151451fb3039c628ba7
+  checksum: 10/f179378e7ed09921d1ef40d46d08840d681ec735b45f4a093cb46856dc041b617bb8d2eadb76eb99ae5d40369a186db2b640aa68c0bd03c6162fb7b5bf2db0db
   languageName: node
   linkType: hard
 
@@ -1520,7 +1520,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^26.6.7":
+"@types/node@npm:^26.6.11":
   version: 26.6.11
   resolution: "@types/node@npm:26.6.11"
   dependencies:
@@ -1678,7 +1678,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vitest/coverage-v8@npm:^5.1.1":
+"@vitest/coverage-v8@npm:^5.1.2":
   version: 5.1.2
   resolution: "@vitest/coverage-v8@npm:5.1.2"
   dependencies:
@@ -1922,14 +1922,14 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "chorus@workspace:."
   dependencies:
-    "@aws-sdk/client-polly": "npm:^3.1177.0"
+    "@aws-sdk/client-polly": "npm:^3.1179.0"
     "@eyevinn/srt": "npm:^0.8.3"
     "@fusion2004/nodeshout-koffi": "npm:^3.2.1"
     "@mux/ts": "npm:^16.3.0"
     "@sapphire/framework": "npm:^5.5.1"
     "@types/lodash-es": "npm:^4.17.12"
-    "@types/node": "npm:^26.6.7"
-    "@vitest/coverage-v8": "npm:^5.1.1"
+    "@types/node": "npm:^26.6.11"
+    "@vitest/coverage-v8": "npm:^5.1.2"
     bottleneck: "npm:^2.19.5"
     bufferutil: "npm:^4.2.0"
     cheerio: "npm:^1.2.0"
@@ -1940,13 +1940,13 @@ __metadata:
     oxlint: "npm:^1.95.0"
     pino: "npm:^10.4.0"
     pino-pretty: "npm:^13.2.0"
-    railway: "npm:^3.17.0"
+    railway: "npm:^3.19.1"
     tsx: "npm:^4.23.15"
     typescript: "npm:^7.0.2"
     ulid: "npm:^3.0.2"
     utf-8-validate: "npm:^6.1.0"
-    vite: "npm:^8.3.8"
-    vitest: "npm:^5.1.1"
+    vite: "npm:^8.4.0"
+    vitest: "npm:^5.1.2"
     xmlbuilder: "npm:^15.1.1"
     xstate: "npm:^5.33.4"
     zlib-sync: "npm:^0.1.10"
@@ -3391,15 +3391,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"railway@npm:^3.17.0":
-  version: 3.17.0
-  resolution: "railway@npm:3.17.0"
+"railway@npm:^3.19.1":
+  version: 3.19.1
+  resolution: "railway@npm:3.19.1"
   dependencies:
     "@graphql-typed-document-node/core": "npm:^3.2.0"
     graphql: "npm:^16.10.0"
   bin:
     railway-iac-ts: dist/iac/bin.js
-  checksum: 10/d131c9e612fa010be5c26e6bd05918f3e86526c598f0b4f677de8a600a43d2fcf00038a7b9cc8d90b4eb71903c96dff7b20d71e9f16981676f4cecacf3fc1f07
+  checksum: 10/d0c91edd7b061eacd2f638936598d0038dce5891cf268a7d2567efae486fc8f2c972110f71721faf5aeee0d11dc369538f9ff1d1b433ecc41f917c535ccb0ae1
   languageName: node
   linkType: hard
 
@@ -3900,7 +3900,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.3.8":
+"vite@npm:^8.4.0":
   version: 8.4.0
   resolution: "vite@npm:8.4.0"
   dependencies:
@@ -3960,7 +3960,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vitest@npm:^5.1.1":
+"vitest@npm:^5.1.2":
   version: 5.1.2
   resolution: "vitest@npm:5.1.2"
   dependencies:
