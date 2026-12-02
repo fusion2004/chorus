@@ -1,5 +1,4 @@
-import { container } from '@sapphire/pieces';
-import { Events } from '@sapphire/framework';
+import { container, Events } from '@sapphire/framework';
 import { fakeClient } from '@test/helpers/sapphire.js';
 
 export interface RunCommandResult {
