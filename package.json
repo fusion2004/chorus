@@ -9,7 +9,7 @@
   "dependencies": {
     "@aws-sdk/client-polly": "^3.1179.0",
     "@eyevinn/srt": "^0.8.3",
-    "@fusion2004/nodeshout-koffi": "^3.2.1",
+    "@fusion2004/nodeshout-koffi": "^4.0.0",
     "@mux/ts": "^16.3.0",
     "@sapphire/framework": "^5.5.1",
     "bottleneck": "^2.19.5",

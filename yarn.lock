@@ -590,12 +590,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fusion2004/nodeshout-koffi@npm:^3.2.1":
-  version: 3.2.1
-  resolution: "@fusion2004/nodeshout-koffi@npm:3.2.1"
+"@fusion2004/nodeshout-koffi@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@fusion2004/nodeshout-koffi@npm:4.0.0"
   dependencies:
-    koffi: "npm:^3.3.0"
-  checksum: 10/dfab7f38599e5ad83f63e1c1aadcaacc5ce9bb99f179f89174f9fdb6c6c70ba00e996536aef51c826d3481eb883c79f56cffc91f435f4910215ec3f55f6b786b
+    koffi: "npm:^3.3.8"
+  checksum: 10/b39e189cc38963db7f5c3bb4e35d2c6f60e4c20eefc862d5afc8bfccc15a5a2fb0882b31bb108b0a83238ef4ad6cf1a0c84ac929c99085502364f97781d8943b
   languageName: node
   linkType: hard
 
@@ -648,142 +648,142 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@koromix/koffi-android-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-android-arm64@npm:3.3.3"
+"@koromix/koffi-android-arm64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-android-arm64@npm:3.3.8"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-android-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-android-x64@npm:3.3.3"
+"@koromix/koffi-android-x64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-android-x64@npm:3.3.8"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-darwin-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-darwin-arm64@npm:3.3.3"
+"@koromix/koffi-darwin-arm64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-darwin-arm64@npm:3.3.8"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-darwin-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-darwin-x64@npm:3.3.3"
+"@koromix/koffi-darwin-x64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-darwin-x64@npm:3.3.8"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-freebsd-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-freebsd-arm64@npm:3.3.3"
+"@koromix/koffi-freebsd-arm64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-freebsd-arm64@npm:3.3.8"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-freebsd-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-freebsd-ia32@npm:3.3.3"
+"@koromix/koffi-freebsd-ia32@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-freebsd-ia32@npm:3.3.8"
   conditions: os=freebsd & cpu=ia32
   languageName: node
   linkType: hard
 
-"@koromix/koffi-freebsd-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-freebsd-x64@npm:3.3.3"
+"@koromix/koffi-freebsd-x64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-freebsd-x64@npm:3.3.8"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-arm64@npm:3.3.3"
+"@koromix/koffi-linux-arm64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-arm64@npm:3.3.8"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-arm@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-arm@npm:3.3.3"
+"@koromix/koffi-linux-arm@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-arm@npm:3.3.8"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-ia32@npm:3.3.3"
+"@koromix/koffi-linux-ia32@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-ia32@npm:3.3.8"
   conditions: os=linux & cpu=ia32
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-loong64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-loong64@npm:3.3.3"
+"@koromix/koffi-linux-loong64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-loong64@npm:3.3.8"
   conditions: os=linux & cpu=loong64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-ppc64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-ppc64@npm:3.3.3"
+"@koromix/koffi-linux-ppc64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-ppc64@npm:3.3.8"
   conditions: os=linux & cpu=ppc64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-riscv64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-riscv64@npm:3.3.3"
+"@koromix/koffi-linux-riscv64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-riscv64@npm:3.3.8"
   conditions: os=linux & cpu=riscv64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-linux-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-linux-x64@npm:3.3.3"
+"@koromix/koffi-linux-x64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-linux-x64@npm:3.3.8"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-openbsd-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-openbsd-arm64@npm:3.3.3"
+"@koromix/koffi-openbsd-arm64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-openbsd-arm64@npm:3.3.8"
   conditions: os=openbsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-openbsd-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-openbsd-ia32@npm:3.3.3"
+"@koromix/koffi-openbsd-ia32@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-openbsd-ia32@npm:3.3.8"
   conditions: os=openbsd & cpu=ia32
   languageName: node
   linkType: hard
 
-"@koromix/koffi-openbsd-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-openbsd-x64@npm:3.3.3"
+"@koromix/koffi-openbsd-x64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-openbsd-x64@npm:3.3.8"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-win32-arm64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-win32-arm64@npm:3.3.3"
+"@koromix/koffi-win32-arm64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-win32-arm64@npm:3.3.8"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@koromix/koffi-win32-ia32@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-win32-ia32@npm:3.3.3"
+"@koromix/koffi-win32-ia32@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-win32-ia32@npm:3.3.8"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@koromix/koffi-win32-x64@npm:3.3.3":
-  version: 3.3.3
-  resolution: "@koromix/koffi-win32-x64@npm:3.3.3"
+"@koromix/koffi-win32-x64@npm:3.3.8":
+  version: 3.3.8
+  resolution: "@koromix/koffi-win32-x64@npm:3.3.8"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1924,7 +1924,7 @@ __metadata:
   dependencies:
     "@aws-sdk/client-polly": "npm:^3.1179.0"
     "@eyevinn/srt": "npm:^0.8.3"
-    "@fusion2004/nodeshout-koffi": "npm:^3.2.1"
+    "@fusion2004/nodeshout-koffi": "npm:^4.0.0"
     "@mux/ts": "npm:^16.3.0"
     "@sapphire/framework": "npm:^5.5.1"
     "@types/lodash-es": "npm:^4.17.12"
@@ -2625,30 +2625,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"koffi@npm:^3.3.0":
-  version: 3.3.3
-  resolution: "koffi@npm:3.3.3"
+"koffi@npm:^3.3.8":
+  version: 3.3.8
+  resolution: "koffi@npm:3.3.8"
   dependencies:
-    "@koromix/koffi-android-arm64": "npm:3.3.3"
-    "@koromix/koffi-android-x64": "npm:3.3.3"
-    "@koromix/koffi-darwin-arm64": "npm:3.3.3"
-    "@koromix/koffi-darwin-x64": "npm:3.3.3"
-    "@koromix/koffi-freebsd-arm64": "npm:3.3.3"
-    "@koromix/koffi-freebsd-ia32": "npm:3.3.3"
-    "@koromix/koffi-freebsd-x64": "npm:3.3.3"
-    "@koromix/koffi-linux-arm": "npm:3.3.3"
-    "@koromix/koffi-linux-arm64": "npm:3.3.3"
-    "@koromix/koffi-linux-ia32": "npm:3.3.3"
-    "@koromix/koffi-linux-loong64": "npm:3.3.3"
-    "@koromix/koffi-linux-ppc64": "npm:3.3.3"
-    "@koromix/koffi-linux-riscv64": "npm:3.3.3"
-    "@koromix/koffi-linux-x64": "npm:3.3.3"
-    "@koromix/koffi-openbsd-arm64": "npm:3.3.3"
-    "@koromix/koffi-openbsd-ia32": "npm:3.3.3"
-    "@koromix/koffi-openbsd-x64": "npm:3.3.3"
-    "@koromix/koffi-win32-arm64": "npm:3.3.3"
-    "@koromix/koffi-win32-ia32": "npm:3.3.3"
-    "@koromix/koffi-win32-x64": "npm:3.3.3"
+    "@koromix/koffi-android-arm64": "npm:3.3.8"
+    "@koromix/koffi-android-x64": "npm:3.3.8"
+    "@koromix/koffi-darwin-arm64": "npm:3.3.8"
+    "@koromix/koffi-darwin-x64": "npm:3.3.8"
+    "@koromix/koffi-freebsd-arm64": "npm:3.3.8"
+    "@koromix/koffi-freebsd-ia32": "npm:3.3.8"
+    "@koromix/koffi-freebsd-x64": "npm:3.3.8"
+    "@koromix/koffi-linux-arm": "npm:3.3.8"
+    "@koromix/koffi-linux-arm64": "npm:3.3.8"
+    "@koromix/koffi-linux-ia32": "npm:3.3.8"
+    "@koromix/koffi-linux-loong64": "npm:3.3.8"
+    "@koromix/koffi-linux-ppc64": "npm:3.3.8"
+    "@koromix/koffi-linux-riscv64": "npm:3.3.8"
+    "@koromix/koffi-linux-x64": "npm:3.3.8"
+    "@koromix/koffi-openbsd-arm64": "npm:3.3.8"
+    "@koromix/koffi-openbsd-ia32": "npm:3.3.8"
+    "@koromix/koffi-openbsd-x64": "npm:3.3.8"
+    "@koromix/koffi-win32-arm64": "npm:3.3.8"
+    "@koromix/koffi-win32-ia32": "npm:3.3.8"
+    "@koromix/koffi-win32-x64": "npm:3.3.8"
   dependenciesMeta:
     "@koromix/koffi-android-arm64":
       optional: true
@@ -2690,7 +2690,7 @@ __metadata:
       optional: true
     "@koromix/koffi-win32-x64":
       optional: true
-  checksum: 10/e1c3cd8b10e50f9c7479d2c7ce2822e98db7ebf1e3e9928907ec4fef8b7191bc760459514a146409901cd522860d34f699b86c1f31d0099443b4940a4f36a7db
+  checksum: 10/1e9f442b2d23a84a5191ee9669a406fbd0d6634969b093eee668a2a6a45e0ce1eca59f1cce5390c7d3b7b6b210139764c1418fa7b22b816964ce2b6c7c16aaa9
   languageName: node
   linkType: hard
 
