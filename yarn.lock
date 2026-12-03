@@ -5,9 +5,9 @@ __metadata:
   version: 10
   cacheKey: 10
 
-"@aws-sdk/client-polly@npm:^3.1179.0":
-  version: 3.1179.0
-  resolution: "@aws-sdk/client-polly@npm:3.1179.0"
+"@aws-sdk/client-polly@npm:^3.1181.0":
+  version: 3.1181.0
+  resolution: "@aws-sdk/client-polly@npm:3.1181.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-node": "npm:^3.972.99"
@@ -19,7 +19,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/f179378e7ed09921d1ef40d46d08840d681ec735b45f4a093cb46856dc041b617bb8d2eadb76eb99ae5d40369a186db2b640aa68c0bd03c6162fb7b5bf2db0db
+  checksum: 10/4b33c87215efa223ad43cd2b3ad904cd1661bc1d647f11f49ac8fa3b62f86769f1bef45e9047e24052faff8f0e58550a5f4146a24f2f5d63afe6d8a9f8c86b04
   languageName: node
   linkType: hard
 
@@ -1879,7 +1879,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "chorus@workspace:."
   dependencies:
-    "@aws-sdk/client-polly": "npm:^3.1179.0"
+    "@aws-sdk/client-polly": "npm:^3.1181.0"
     "@eyevinn/srt": "npm:^0.8.3"
     "@fusion2004/nodeshout-koffi": "npm:^4.0.0"
     "@mux/ts": "npm:^16.3.0"
