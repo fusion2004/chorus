@@ -7,7 +7,7 @@
   "main": "dist/index.js",
   "type": "module",
   "dependencies": {
-    "@aws-sdk/client-polly": "^3.1179.0",
+    "@aws-sdk/client-polly": "^3.1181.0",
     "@eyevinn/srt": "^0.8.3",
     "@fusion2004/nodeshout-koffi": "^4.0.0",
     "@mux/ts": "^16.3.0",
@@ -26,7 +26,7 @@
     "zlib-sync": "^0.1.10"
   },
   "engines": {
-    "node": "26.13.1"
+    "node": "26.14.0"
   },
   "scripts": {
     "dev": "tsx watch src/index.ts | pino-pretty",
