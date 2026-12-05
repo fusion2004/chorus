@@ -5,12 +5,12 @@ __metadata:
   version: 10
   cacheKey: 10
 
-"@aws-sdk/client-polly@npm:^3.1181.0":
-  version: 3.1181.0
-  resolution: "@aws-sdk/client-polly@npm:3.1181.0"
+"@aws-sdk/client-polly@npm:^3.1183.0":
+  version: 3.1183.0
+  resolution: "@aws-sdk/client-polly@npm:3.1183.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
-    "@aws-sdk/credential-provider-node": "npm:^3.972.99"
+    "@aws-sdk/credential-provider-node": "npm:^3.972.100"
     "@aws-sdk/eventstream-handler-node": "npm:^3.972.43"
     "@aws-sdk/middleware-eventstream": "npm:^3.972.39"
     "@aws-sdk/types": "npm:^3.975.1"
@@ -19,7 +19,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/4b33c87215efa223ad43cd2b3ad904cd1661bc1d647f11f49ac8fa3b62f86769f1bef45e9047e24052faff8f0e58550a5f4146a24f2f5d63afe6d8a9f8c86b04
+  checksum: 10/e4ba3fc19edc13db82a806bcbc8f696d10baf6556402602b75990f0a3182e871ad691b7bda525e198ae01096965c4735c15849772a911449de6aa89d100c4d3e
   languageName: node
   linkType: hard
 
@@ -52,9 +52,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-http@npm:^3.972.88":
-  version: 3.972.88
-  resolution: "@aws-sdk/credential-provider-http@npm:3.972.88"
+"@aws-sdk/credential-provider-http@npm:^3.972.89":
+  version: 3.972.89
+  resolution: "@aws-sdk/credential-provider-http@npm:3.972.89"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/types": "npm:^3.975.1"
@@ -63,17 +63,17 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/623aae79b27b5e6891a6b9279da9cd53c53ca2b70f473e906c7a118eedccc3963657039726fb2415a4e698bc42878c6a5ef4b7ad79d411f936f1e3541dc62c28
+  checksum: 10/48fab820d9ea714369b8f2c699e713de8991375295b95b0060b7b8068c241dcb629d108d6677fb740ec0a89a14db3add941d35146fb481b1ee4884330fe69af6
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-ini@npm:^3.973.32":
-  version: 3.973.32
-  resolution: "@aws-sdk/credential-provider-ini@npm:3.973.32"
+"@aws-sdk/credential-provider-ini@npm:^3.973.33":
+  version: 3.973.33
+  resolution: "@aws-sdk/credential-provider-ini@npm:3.973.33"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-env": "npm:^3.972.86"
-    "@aws-sdk/credential-provider-http": "npm:^3.972.88"
+    "@aws-sdk/credential-provider-http": "npm:^3.972.89"
     "@aws-sdk/credential-provider-login": "npm:^3.972.94"
     "@aws-sdk/credential-provider-process": "npm:^3.972.86"
     "@aws-sdk/credential-provider-sso": "npm:^3.973.30"
@@ -84,7 +84,7 @@ __metadata:
     "@smithy/credential-provider-imds": "npm:^4.5.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/da0bf38772b98a16a422919a5aedd1f7e2710998feb55312659d02b78c404ce6093d9bc564121e158c92c3ca50b3e228fff8c93de59b107143e6a5bc408821f3
+  checksum: 10/7100d84d2d39c45b789154377bb8c5e7dd12bd20ba2de6a582c8824be40d5d970a40d56ffc76e8b2133787eab955db76a258d2c0371afd386d8392d2be73ee46
   languageName: node
   linkType: hard
 
@@ -102,13 +102,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-node@npm:^3.972.99":
-  version: 3.972.99
-  resolution: "@aws-sdk/credential-provider-node@npm:3.972.99"
+"@aws-sdk/credential-provider-node@npm:^3.972.100":
+  version: 3.972.100
+  resolution: "@aws-sdk/credential-provider-node@npm:3.972.100"
   dependencies:
     "@aws-sdk/credential-provider-env": "npm:^3.972.86"
-    "@aws-sdk/credential-provider-http": "npm:^3.972.88"
-    "@aws-sdk/credential-provider-ini": "npm:^3.973.32"
+    "@aws-sdk/credential-provider-http": "npm:^3.972.89"
+    "@aws-sdk/credential-provider-ini": "npm:^3.973.33"
     "@aws-sdk/credential-provider-process": "npm:^3.972.86"
     "@aws-sdk/credential-provider-sso": "npm:^3.973.30"
     "@aws-sdk/credential-provider-web-identity": "npm:^3.972.92"
@@ -117,7 +117,7 @@ __metadata:
     "@smithy/credential-provider-imds": "npm:^4.5.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/84f23ee7809fd71d10a077c81c3aec7bff9a430c60daa1f9ce0c4fb68200e4738d508bf7fc5c5f8105cb20420816fd1c2cbc954774023554c117677e1bee25ac
+  checksum: 10/eba6b5ab885eaa560ef76d422d95a8e5eefa27c70830d09148ee8f54afbe02cc574c8a6521c12fcd94c7c77acc246e396ec55c0ca25d497944eb85387cc0bb71
   languageName: node
   linkType: hard
 
@@ -773,10 +773,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mux/ts@npm:^16.3.0":
-  version: 16.3.0
-  resolution: "@mux/ts@npm:16.3.0"
-  checksum: 10/99b3410038a2a1094b52b49eb1c0bb93330d8b1dda37de1b0b04064fc129ac1642970520684d1d39e2d59dab2df4015d3ef497695b7d68c6bbcdf17f4a10528d
+"@mux/ts@npm:^16.4.0":
+  version: 16.4.0
+  resolution: "@mux/ts@npm:16.4.0"
+  checksum: 10/7820efc04931098ba3ccdd44054bf8e9959ccf130fdfb5b5f96766460d10bcd1347317753cea5f74bd84df292ff6427d0e99446d5e10fa61a349dd90fb0a023b
   languageName: node
   linkType: hard
 
@@ -1879,10 +1879,10 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "chorus@workspace:."
   dependencies:
-    "@aws-sdk/client-polly": "npm:^3.1181.0"
+    "@aws-sdk/client-polly": "npm:^3.1183.0"
     "@eyevinn/srt": "npm:^0.8.3"
     "@fusion2004/nodeshout-koffi": "npm:^4.0.0"
-    "@mux/ts": "npm:^16.3.0"
+    "@mux/ts": "npm:^16.4.0"
     "@sapphire/framework": "npm:^5.5.1"
     "@types/lodash-es": "npm:^4.17.12"
     "@types/node": "npm:^26.6.11"
@@ -1897,12 +1897,12 @@ __metadata:
     oxlint: "npm:^1.96.0"
     pino: "npm:^10.4.0"
     pino-pretty: "npm:^13.2.0"
-    railway: "npm:^3.19.1"
+    railway: "npm:^3.20.3"
     tsx: "npm:^4.23.15"
     typescript: "npm:^7.0.2"
     ulid: "npm:^3.0.2"
     utf-8-validate: "npm:^6.1.0"
-    vite: "npm:^8.4.0"
+    vite: "npm:^8.4.1"
     vitest: "npm:^5.1.2"
     xmlbuilder: "npm:^15.1.1"
     xstate: "npm:^5.33.4"
@@ -3299,7 +3299,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.33":
+"postcss@npm:^8.5.34":
   version: 8.5.34
   resolution: "postcss@npm:8.5.34"
   dependencies:
@@ -3348,15 +3348,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"railway@npm:^3.19.1":
-  version: 3.19.1
-  resolution: "railway@npm:3.19.1"
+"railway@npm:^3.20.3":
+  version: 3.20.3
+  resolution: "railway@npm:3.20.3"
   dependencies:
     "@graphql-typed-document-node/core": "npm:^3.2.0"
     graphql: "npm:^16.10.0"
   bin:
     railway-iac-ts: dist/iac/bin.js
-  checksum: 10/d0c91edd7b061eacd2f638936598d0038dce5891cf268a7d2567efae486fc8f2c972110f71721faf5aeee0d11dc369538f9ff1d1b433ecc41f917c535ccb0ae1
+  checksum: 10/9d84bba7aa05fd43a7bd38c39711e7fec16774df4c5319b73823e2898a547004e43a05211c9b1209acf3f0b52e9c0144f47cdf6f897309235291704024c3940c
   languageName: node
   linkType: hard
 
@@ -3394,7 +3394,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.3.2":
+"rolldown@npm:~1.3.4":
   version: 1.3.4
   resolution: "rolldown@npm:1.3.4"
   dependencies:
@@ -3857,16 +3857,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.0":
-  version: 8.4.0
-  resolution: "vite@npm:8.4.0"
+"vite@npm:^8.4.1":
+  version: 8.4.1
+  resolution: "vite@npm:8.4.1"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.33"
-    rolldown: "npm:~1.3.2"
+    postcss: "npm:^8.5.34"
+    rolldown: "npm:~1.3.4"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
@@ -3913,7 +3913,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10/514db40767dd36afb750a9f6c365f293de14a0e5942fc47303e69d67c8b9c04db708cdf07d401459aa0b8fac9bdbc6c051cd602033e354ecc8df1e680d8267d3
+  checksum: 10/27255dcf0ad1ce5e8b53c560160713db1a4a8bf76f6b6469fd0f8a7d3db7ad1cec91a8cb71c1d48c22eec11d568d91a20db8a79f087d1f590159dd3fee617b0c
   languageName: node
   linkType: hard
 
