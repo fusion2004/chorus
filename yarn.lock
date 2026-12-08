@@ -298,7 +298,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/builders@npm:^1.13.0, @discordjs/builders@npm:^1.15.0":
+"@discordjs/builders@npm:^1.15.0":
   version: 1.15.0
   resolution: "@discordjs/builders@npm:1.15.0"
   dependencies:
@@ -1215,91 +1215,82 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/discord-utilities@npm:^3.5.0":
-  version: 3.5.0
-  resolution: "@sapphire/discord-utilities@npm:3.5.0"
+"@sapphire/discord-utilities@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "@sapphire/discord-utilities@npm:5.0.0"
   dependencies:
-    discord-api-types: "npm:^0.38.1"
-  checksum: 10/6142d7807a58243ca12137189557b217527be45c61ccb1801bd05c54915eacfa379e894226c799af1992fa8c9f0eae9e0ee1a62cd8149fa5598fd219f592e534
+    discord-api-types: "npm:^0.38.59"
+  checksum: 10/02f37af898a368645c43364e0c4a84ebdada0dd106615f421a7cf0f187b3055ac94719824975357777c6b18584510542092557149325d2ae4d3219862d6d48a9
   languageName: node
   linkType: hard
 
-"@sapphire/discord-utilities@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "@sapphire/discord-utilities@npm:4.0.0"
+"@sapphire/discord.js-utilities@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "@sapphire/discord.js-utilities@npm:8.0.0"
   dependencies:
-    discord-api-types: "npm:^0.38.30"
-  checksum: 10/d7be32d3759913de54fff3be7bdca7f5ebd61ec39c3aef58c182ceba135ede542e2935db22ff7826d5f3552c5b663f6dc4d040b7b6fb46930618c0f527311900
+    "@sapphire/discord-utilities": "npm:^5.0.0"
+    "@sapphire/duration": "npm:^2.0.0"
+    "@sapphire/utilities": "npm:^4.0.0"
+  peerDependencies:
+    discord.js: "*"
+  checksum: 10/1c12fc0dd3f854960f3930d926a02ceadb7ebce15b0c2539f4ee069f39acf9b8284aec08f26ad4646dee14018a1f6fcf7d6a432a7bd6e78be436ab2cee800214
   languageName: node
   linkType: hard
 
-"@sapphire/discord.js-utilities@npm:^7.3.3":
-  version: 7.3.3
-  resolution: "@sapphire/discord.js-utilities@npm:7.3.3"
+"@sapphire/duration@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/duration@npm:2.0.0"
+  checksum: 10/865271d59af7020bde12f97590ab892097d79ece0efe4fbc3a95d545568517dc6b0f3515a87ec26d2214f719fc0cccac42f568a9c351c24adedb2c8935ae8095
+  languageName: node
+  linkType: hard
+
+"@sapphire/framework@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@sapphire/framework@npm:6.0.0"
   dependencies:
-    "@sapphire/discord-utilities": "npm:^3.5.0"
-    "@sapphire/duration": "npm:^1.2.0"
-    "@sapphire/utilities": "npm:^3.18.2"
-    tslib: "npm:^2.8.1"
-  checksum: 10/cd6aa2ac3ccedb45c125d40d11489447c10f9bf279fd188992db564457562e326ba0134d1f72b0ceb2a8cccc4d151dff39e3bca64818025ce1f7c6c580c5e51c
+    "@discordjs/builders": "npm:^1.15.0"
+    "@sapphire/discord-utilities": "npm:^5.0.0"
+    "@sapphire/discord.js-utilities": "npm:^8.0.0"
+    "@sapphire/lexure": "npm:^2.0.0"
+    "@sapphire/pieces": "npm:^5.0.1"
+    "@sapphire/ratelimits": "npm:^3.0.0"
+    "@sapphire/result": "npm:^3.1.0"
+    "@sapphire/stopwatch": "npm:^2.0.0"
+    "@sapphire/utilities": "npm:^4.0.0"
+  checksum: 10/ca134434696c3030bf97228d1b8a8c9b5c291b69154422af35581fb36548ba748dacddde3dd620e3f23f2da62e701ce2b6961d30d58cbd8d2cd83f882011ca46
   languageName: node
   linkType: hard
 
-"@sapphire/duration@npm:^1.2.0":
-  version: 1.2.0
-  resolution: "@sapphire/duration@npm:1.2.0"
-  checksum: 10/70fdb4f699ff5ecdccb25ba72a5917956195e9d377dd2dc7affaa0ec1e1145d1f5c3f79e595ac0f6edcec2a78fdc14acc5fdc591b1559f17df69532eb428967b
-  languageName: node
-  linkType: hard
-
-"@sapphire/framework@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "@sapphire/framework@npm:5.5.1"
+"@sapphire/lexure@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/lexure@npm:2.0.0"
   dependencies:
-    "@discordjs/builders": "npm:^1.13.0"
-    "@sapphire/discord-utilities": "npm:^4.0.0"
-    "@sapphire/discord.js-utilities": "npm:^7.3.3"
-    "@sapphire/lexure": "npm:^1.1.12"
-    "@sapphire/pieces": "npm:^4.4.1"
-    "@sapphire/ratelimits": "npm:^2.4.11"
-    "@sapphire/result": "npm:^2.8.0"
-    "@sapphire/stopwatch": "npm:^1.5.4"
-    "@sapphire/utilities": "npm:^3.18.2"
-  checksum: 10/271dfb909ad294fb2bd4d245c507718198b8d1fde4f532667926984bfd1c4624947fe0699b4d6ac585d499e9b794259694df981996a86147834ea05ac7be6022
+    "@sapphire/result": "npm:^3.0.0"
+  checksum: 10/b00d9fae70b1d47c65e5aa6fa6d90c72f33bc60195f6762b0ba4a7358aec723087781d9b39371cd1f479714bab89f73146f8eccb7e812518e0cce8686e43e803
   languageName: node
   linkType: hard
 
-"@sapphire/lexure@npm:^1.1.12":
-  version: 1.1.12
-  resolution: "@sapphire/lexure@npm:1.1.12"
-  dependencies:
-    "@sapphire/result": "npm:^2.8.0"
-  checksum: 10/a6560ce1cba4b855fa8d410de5fd2017fb32418d4b71a40d97959fa0022963057ebd13b05f3dfe380a034247c736a00d0f5d38cdda95238ce3351dbb78fd5848
-  languageName: node
-  linkType: hard
-
-"@sapphire/pieces@npm:^4.4.1":
-  version: 4.4.1
-  resolution: "@sapphire/pieces@npm:4.4.1"
+"@sapphire/pieces@npm:^5.0.1":
+  version: 5.0.2
+  resolution: "@sapphire/pieces@npm:5.0.2"
   dependencies:
     "@discordjs/collection": "npm:^2.1.1"
-    "@sapphire/utilities": "npm:^3.18.2"
-    tslib: "npm:^2.8.1"
-  checksum: 10/54412619808ff107d88ecb2857291a8f9cb318c9f78a0ca3f729844d343fe3620694ec924b6878e9811a9989291cdd8396d2e877c63a969643979faeb3f242b6
+    "@sapphire/utilities": "npm:^4.0.0"
+  checksum: 10/81ef221a436ff8fd0915f8c13846e99a01b10a9eb7fe7d11b50e3533a9c48004b9d8ec5fefd4e3646a53a3ee632857aacc657eab97acef672c7b69c2e4812f45
   languageName: node
   linkType: hard
 
-"@sapphire/ratelimits@npm:^2.4.11":
-  version: 2.4.11
-  resolution: "@sapphire/ratelimits@npm:2.4.11"
-  checksum: 10/cd88badd6fabcfe16632374b882cbf1c81b599ff40395175d03d4602d75c7ae97209e638b61cf6919f2806f7d0906f2a5f45722bc1f4fd42bac1e5a42992d436
+"@sapphire/ratelimits@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@sapphire/ratelimits@npm:3.0.0"
+  checksum: 10/b3a4bcf62662c7eb90220e6a5477b5ace8b0172611d21fe5ec5feefe010de4c8e27e91a41982e2c0bb68bee835cef04280e944e9edf98b59ca9a2f408ca058c2
   languageName: node
   linkType: hard
 
-"@sapphire/result@npm:^2.8.0":
-  version: 2.8.0
-  resolution: "@sapphire/result@npm:2.8.0"
-  checksum: 10/d724707001a79412c65bb23ac522911677ba97576aa1b24e93180b75e9ab9e3ef26f7bfa549057ac0e12a0f8a8fc1d9cc86b3542f48405f89ed34548e3fff8ee
+"@sapphire/result@npm:^3.0.0, @sapphire/result@npm:^3.1.0":
+  version: 3.1.0
+  resolution: "@sapphire/result@npm:3.1.0"
+  checksum: 10/07af3e5595e526f0214c1940423cdd0a6046d086bf92ab3ddf4f8feee9ea61af3b05cbe396c31d59e3bf841ba8a7c6fccf1ce06508c2fa62981bce0c34495203
   languageName: node
   linkType: hard
 
@@ -1320,19 +1311,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/stopwatch@npm:^1.5.4":
-  version: 1.5.4
-  resolution: "@sapphire/stopwatch@npm:1.5.4"
-  dependencies:
-    tslib: "npm:^2.8.1"
-  checksum: 10/17fd84c665340cd19a49b615837225f78fc2b1c6bac7d17680efafd7af475a6744297e8205a60f2392a87c4798231d49e32a1caeb570b73fc5a39346f2b9fcde
+"@sapphire/stopwatch@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@sapphire/stopwatch@npm:2.0.0"
+  checksum: 10/6ab1323632976fef60c991798d5dc25ffb5da874db0fe14acf638c8d579581271f5a05fd6bcb7b611679757226df9731ba7793bd00927eec0f467e84731a1927
   languageName: node
   linkType: hard
 
-"@sapphire/utilities@npm:^3.18.2":
-  version: 3.18.3
-  resolution: "@sapphire/utilities@npm:3.18.3"
-  checksum: 10/28dc02411965acb5dc8423c0d86326f04f988e837c1ab8f87389c86ca149fa5d847526d33ccc60330685bb1882494c234113c3c0767d703c4dbd6fbb16cef759
+"@sapphire/utilities@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@sapphire/utilities@npm:4.0.0"
+  checksum: 10/07e958dfdd17c5b165eeef942a036f7d512dd991045ecb49d3072bfd11a0a5464caaa47c053b8353e8cc21729f8b1adb799b66d40d3fff1546c30fd5aabcec16
   languageName: node
   linkType: hard
 
@@ -1883,7 +1872,7 @@ __metadata:
     "@eyevinn/srt": "npm:^0.8.3"
     "@fusion2004/nodeshout-koffi": "npm:^4.0.0"
     "@mux/ts": "npm:^16.4.0"
-    "@sapphire/framework": "npm:^5.5.1"
+    "@sapphire/framework": "npm:^6.0.0"
     "@types/lodash-es": "npm:^4.17.12"
     "@types/node": "npm:^26.6.11"
     "@vitest/coverage-v8": "npm:^5.1.2"
@@ -2032,10 +2021,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.30, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50":
+"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50":
   version: 0.38.60
   resolution: "discord-api-types@npm:0.38.60"
   checksum: 10/0554dab9a587349588b46708dda068138918ec76ae19e4f0acb8864ed0c995ae9e6db623906d9505d71e6f2f73f4e5afb0fd15402fe66aafaf716d380f76f0e4
+  languageName: node
+  linkType: hard
+
+"discord-api-types@npm:^0.38.59":
+  version: 0.38.62
+  resolution: "discord-api-types@npm:0.38.62"
+  checksum: 10/d08145df1040086ca526adc4a6fd6b9058b574b4b9884f05560190765a9137c5685b6c9dcb621b23112a1e2bde64b28d3b35c94e525c8cafb6abf7d8472054b6
   languageName: node
   linkType: hard
 
@@ -3630,7 +3626,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.6.2, tslib@npm:^2.6.3, tslib@npm:^2.8.1":
+"tslib@npm:^2.6.2, tslib@npm:^2.6.3":
   version: 2.9.1
   resolution: "tslib@npm:2.9.1"
   checksum: 10/20aa8c3282c88f8dd1bf0a62c5b1aa03b35998cbc6db4780f6e84d593ba4ffe232bd967916c6e0f96b9e5d719dade9e329d1b2cfede31043481d8fd13f10ca5f
