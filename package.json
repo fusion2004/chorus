@@ -7,10 +7,10 @@
   "main": "dist/index.js",
   "type": "module",
   "dependencies": {
-    "@aws-sdk/client-polly": "^3.1184.0",
+    "@aws-sdk/client-polly": "^3.1187.0",
     "@eyevinn/srt": "^0.8.3",
     "@fusion2004/nodeshout-koffi": "^4.0.0",
-    "@mux/ts": "^16.4.0",
+    "@mux/ts": "^16.6.0",
     "@sapphire/framework": "^5.5.1",
     "bottleneck": "^2.19.5",
     "bufferutil": "^4.2.0",
@@ -22,11 +22,11 @@
     "ulid": "^3.0.2",
     "utf-8-validate": "^6.1.0",
     "xmlbuilder": "^15.1.1",
-    "xstate": "^5.33.4",
+    "xstate": "^5.33.5",
     "zlib-sync": "^0.1.10"
   },
   "engines": {
-    "node": "26.14.0"
+    "node": "26.15.0"
   },
   "scripts": {
     "dev": "tsx watch src/index.ts | pino-pretty",
@@ -46,17 +46,17 @@
     "@types/lodash-es": "^4.17.12",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "pino-pretty": "^13.2.0",
     "railway": "^3.20.3",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
   "resolutions": {
-    "@eyevinn/srt/node-gyp": "^13.1.0"
+    "@eyevinn/srt/node-gyp": "^13.2.0"
   },
   "packageManager": "yarn@4.19.0"
 }
