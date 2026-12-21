@@ -11,7 +11,7 @@
     "@eyevinn/srt": "^0.8.3",
     "@fusion2004/nodeshout-koffi": "^4.0.0",
     "@mux/ts": "^16.4.0",
-    "@sapphire/framework": "^5.5.1",
+    "@sapphire/framework": "^6.0.0",
     "bottleneck": "^2.19.5",
     "bufferutil": "^4.2.0",
     "cheerio": "^1.2.0",
