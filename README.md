@@ -4,13 +4,13 @@ Chorus is a Discord bot — the "party rock commander" for [Compoverse](https://
 
 ## Stack
 
-TypeScript (ESM, `nodenext`) · Node 24 · @sapphire/framework v5 · discord.js v14 · XState v5 · nodeshout (Icecast) · AWS Polly · Vitest
+TypeScript (ESM, `nodenext`) · Node 26 · @sapphire/framework v6 · discord.js v14 · XState v5 · nodeshout (Icecast) · AWS Polly · Vitest
 
 ## Running it locally
 
 Prereqs:
 
-- [mise](https://mise.jdx.dev) — pins Node 24 and Yarn 4, manages env defaults, and runs project tasks. Install per the mise docs and add `eval "$(mise activate zsh)"` (or your shell's equivalent) to your shell rc so mise auto-loads on `cd` into the repo.
+- [mise](https://mise.jdx.dev) — pins Node 26 and Yarn 4, manages env defaults, and runs project tasks. Install per the mise docs and add `eval "$(mise activate zsh)"` (or your shell's equivalent) to your shell rc so mise auto-loads on `cd` into the repo.
 - [fnox](https://fnox.jdx.dev) — pulls secrets from 1Password and caches them locally age-encrypted. See "Environment" below for the full setup.
 
 ```bash
